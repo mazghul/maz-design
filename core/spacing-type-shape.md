@@ -34,6 +34,19 @@
 **Do:** tap targets at least 44x44pt. Text that matters at least 13pt.
 **Why:** accessibility and thumb accuracy.
 
+### Rows fill their container
+**Do:** every row in a menu, list or panel spans the full width; its hover highlight and click area cover the whole row, not only the label.
+**Why:** a click just right of the label that does nothing feels broken.
+
+### Icon and close buttons are standard size
+**Do:** close and other icon-only buttons use the standard icon button (about 40px, same as the other round buttons), never a tiny one.
+**Why:** small close buttons are hard to hit and look out of place beside standard buttons.
+
+### Controls never select as text
+**Do:** double-clicking a button, row, menu or nav item never highlights its text; only typing fields (and content meant to be copied) allow selection.
+**Why:** a stray highlight after a quick double-click looks like a glitch.
+
 ### Sources
 - Spacing reel (Dg…, 2026): one 8-point scale, three gap sizes, related things close.
 - Maz's feedback on gaps and overlapping text in the first reskin project.
+- Web dashboard review, 16 Dec 2026: half-width hover rows, a tiny close button, double-click highlights.

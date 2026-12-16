@@ -29,5 +29,14 @@
 **Do:** sheets use the theme's frosted material, with a grabber, large corner radius, and a dimmed or blurred background (about 25%).
 **Watch out:** an opaque subview background hides the frost.
 
+### One glass for everything that pops up
+**Do:** menus, popovers, flyouts and panels share one see-through glass, the same one the content cards use, with the same edge. Never one solid dark sheet here and frosted glass there.
+**Why:** matching materials make pop-ups read as one family; a solid sheet among glass looks broken.
+
+### Glass edges: one thin, even line
+**Do:** draw a glass edge as one even hairline of soft light (a little brighter at the top), about 1px, drawn as an inset shadow. Don't stack two edges (a ring plus a glow band). Don't draw sub-pixel masked lines: one device pixel beads and steps on curves. On tall narrow panels, keep bevel shading and reflections off, or the panel reads as a glass tube.
+**Why:** a doubled or beaded edge looks artificial up close, and that is where people look.
+
 ### Sources
 - Maz's feedback on the first reskin project; Apple Liquid Glass guidance.
+- Web dashboard review, 16 Dec 2026: rail edge looked artificial (two stacked edges, beading on curves, tube look); solid dark menus beside glass cards.

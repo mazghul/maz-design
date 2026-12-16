@@ -36,6 +36,15 @@
 ### Parallel agents: one owner per area
 **Do:** give each area to one agent on its own branch; share tokens in one theme file; merge often; each agent uses its own simulator.
 
+### Fix the pattern everywhere
+**Do:** when a problem is reported on one component, find every component with the same problem and fix them all in the same change. List what you found.
+**Why:** fixing only the named instance leaves the same bug one click away, and the reviewer has to report it again.
+
+### Look before you say done
+**Do:** before calling visual work done, check it at real resolution (zoomed in on a 2x screen), side by side with the reference, and check motion frame by frame. When a reviewer says it looks off, believe the eye over the numbers and look closer.
+**Why:** measurements from a 1x export hid problems that were obvious to the reviewer's eye.
+
 ### Sources
 - Retrospective from the first full app reskin, Dec 2026.
 - Test-checklist reels (OS updates, interruptions).
+- Web dashboard review, 16 Dec 2026: one-component fixes, issues missed at 1x.

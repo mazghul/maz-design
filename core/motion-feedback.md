@@ -40,6 +40,26 @@
 ### Celebrate completions
 **Do:** one haptic and one pop for a finished task or a joined challenge.
 
+### Hover opens only after a pause
+**Do:** a menu or panel that opens on hover waits until the pointer rests on its control for about 0.3s (0.5s felt slow in testing; much under 0.2s and a pointer passing over still triggers it); passing over does nothing. Once open, moving into the panel keeps it open, and it closes about 0.15s after the pointer leaves both. Clicking still opens it at once; touch keeps tap to open.
+**Why:** a pointer crossing a rail or toolbar on its way somewhere else should not set off a pop-up in its path.
+**Example:** moving from the first nav item to the fourth opens nothing; resting on the third for a moment (0.3s) opens its sub-menu.
+
+### Things grow out of what opened them
+**Do:** a menu, popover, panel or dialog grows from the control that opened it (transform origin at that control, starting small, about 20% scale) and shrinks back into it on close. Open in about 0.24s with a spring or strong ease-out, close faster (about 0.18s). Reduce Motion: fade only.
+**Why:** the motion shows where the thing came from and where it goes back to.
+**Example:** good: the brand panel starts beside its button and grows into the centre. Bad: it pops in at the centre from nowhere, or starts at 60% so it seems to come from halfway.
+
+### Every click answers on the next frame
+**Do:** a click that starts something slow (opening a page, switching a view) shows a change within one frame: the selection moves, the old content dims, a thin progress bar runs, or a skeleton appears. Keep that state until the result arrives; never give up on it after a fixed few seconds.
+**Why:** a click with no visible answer reads as a dead click, and people click again.
+**Example:** bad: tapping a nav item, then nothing for 3s. Good: the nav highlight moves at once, the page dims and a bar runs until the new page lands.
+
+### Skeletons fill in gradually
+**Do:** replace skeleton rows with real content one row at a time, top to bottom, about 40 to 60ms apart, each row taking the exact place of its skeleton.
+**Why:** everything swapping at once is a jolt; a gradual fill feels fast and calm.
+
 ### Sources
 - Reels on motion timing, button feedback and UX laws.
 - Lessons from the first reskin: an accidental tap on a button that moved, ghosting on first launch.
+- Web dashboard review, 16 Dec 2026: hover pause, grow-from-trigger, dead clicks on slow navigation, all-at-once skeletons.
